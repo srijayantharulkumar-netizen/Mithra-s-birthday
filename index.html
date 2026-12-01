@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d19">
+<title>For Madhumithra — A little universe of love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120b13;--bg2:#21101e;--pink:#f4a9c7;--rose:#d96c99;--cream:#fff4ef;--gold:#e8c99a;--muted:#d5b9c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 10%,#64294a55,transparent 38%),radial-gradient(ellipse at 90% 55%,#41203d55,transparent 35%),linear-gradient(145deg,#120b13,#1b101b 60%,#100a13)}
+button{font:inherit;cursor:pointer}.serif{font-family:"Cormorant Garamond",serif}.script{font-family:"Great Vibes",cursive}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.star{position:absolute;width:2px;height:2px;background:#fff1f7;border-radius:50%;opacity:.65;animation:twinkle 3s infinite ease-in-out alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.55)}}.petal{position:fixed;top:-30px;z-index:2;pointer-events:none;color:#f2a9c5;animation:fall linear forwards;text-shadow:0 0 10px #ffb7d5}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(500deg);opacity:.1}}
+.screen{position:relative;z-index:1;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:35px 20px}
+.hero{text-align:center;max-width:850px}.eyebrow{font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+.hero .script{font-size:clamp(2.7rem,8vw,6rem);color:var(--pink);margin:24px 0 2px;text-shadow:0 0 35px #e477a955}
+.hero h1{font:500 clamp(2.5rem,7vw,5.6rem)/.98 "Cormorant Garamond",serif;margin:0;color:#fff7f2}
+.hero p{max-width:560px;margin:25px auto;color:var(--muted);font-size:1rem;line-height:1.9}
+.rule{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:25px auto}
+.btn{border:1px solid #f3b7ce88;color:#fff8f5;background:linear-gradient(135deg,#b94d7c,#7d315e);padding:14px 24px;border-radius:99px;box-shadow:0 12px 35px #a53e6d44;transition:.25s;letter-spacing:.04em}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 40px #c44d855e}.btn.ghost{background:#ffffff08;border-color:#e8c99a66;color:var(--gold);box-shadow:none}
+.smallnote{font-size:.75rem;color:#b99eab;margin-top:18px}
+#experience{display:none;position:relative;z-index:1}.section{padding:100px 22px;max-width:1000px;margin:auto}.center{text-align:center}.section-kicker{font-size:.67rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.section-title{font:500 clamp(2.6rem,6vw,4.5rem)/1.04 "Cormorant Garamond",serif;color:var(--pink);margin:16px 0 22px}
+.intro-copy{max-width:650px;margin:0 auto;color:var(--muted);line-height:1.9}
+.divider{width:100%;height:1px;background:linear-gradient(90deg,transparent,#d99bb766,transparent)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:42px}
+.photo-card{min-height:270px;border:1px solid #dba8bd44;border-radius:18px;overflow:hidden;position:relative;background:linear-gradient(145deg,#48253c,#241526);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.photo-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}.photo-card.has-image img{display:block}.photo-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#140c16aa,transparent 65%);pointer-events:none}
+.photo-card span{position:relative;z-index:1;color:#f7dce8;font:italic 1.2rem "Cormorant Garamond",serif}
+.photo-tools{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.letter-wrap{max-width:820px;margin:35px auto 0;background:linear-gradient(145deg,#fff9f5,#fbe9ee);color:#452637;border-radius:5px 5px 22px 22px;padding:clamp(25px,6vw,65px);box-shadow:0 30px 90px #0005;position:relative}
+.letter-wrap:before{content:"";position:absolute;inset:10px;border:1px solid #d9a8b8;pointer-events:none}
+.letter-heading{text-align:center;color:#9b426b;font:600 clamp(2rem,5vw,3.4rem)/1.1 "Cormorant Garamond",serif;margin:5px 0 30px}
+.letter-wrap p{font:400 clamp(1rem,2.2vw,1.15rem)/1.95 "Cormorant Garamond",serif;margin:0 0 22px;position:relative}
+.letter-wrap .sign{text-align:center;color:#9b426b;font-weight:700}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+.cake-area{max-width:650px;margin:38px auto 0;text-align:center}.cake{width:210px;height:160px;margin:0 auto 25px;position:relative;cursor:pointer;filter:drop-shadow(0 16px 18px #0006);transition:.3s}.cake:hover{transform:translateY(-5px)}
+.cake-base{position:absolute;bottom:0;width:210px;height:95px;border-radius:12px 12px 22px 22px;background:linear-gradient(90deg,#b94f7c,#f3a8c5 45%,#b94f7c)}
+.cake-top{position:absolute;bottom:75px;left:0;width:210px;height:42px;border-radius:50%;background:#ffe3ec;border:5px solid #f8b7cf}
+.icing{position:absolute;bottom:53px;left:0;width:210px;height:32px;border-radius:0 0 18px 18px;background:#ffe3ec;clip-path:polygon(0 0,100% 0,100% 65%,90% 100%,80% 60%,68% 100%,55% 65%,42% 100%,28% 60%,16% 100%,7% 65%,0 100%)}
+.candle{position:absolute;bottom:111px;left:99px;width:12px;height:42px;background:repeating-linear-gradient(45deg,#fff 0 6px,#d96c99 6px 12px);border-radius:4px}
+.flame{position:absolute;bottom:151px;left:98px;width:15px;height:22px;background:radial-gradient(ellipse at 50% 70%,#fff7ad 0 15%,#ffb74b 45%,#f36d4d 75%);border-radius:50% 50% 45% 45%;filter:drop-shadow(0 0 12px #ffb44c);animation:flicker .6s infinite alternate}
+@keyframes flicker{to{transform:scale(.82) rotate(5deg)}}
+.cake.blown .flame{display:none}.wish{display:none;max-width:520px;margin:25px auto;padding:22px;border:1px solid #e8c99a77;border-radius:18px;background:#ffffff08;color:var(--cream);line-height:1.8}
+.final-card{border:1px solid #dba8bd55;border-radius:24px;padding:clamp(28px,6vw,60px);background:linear-gradient(145deg,#ffffff0d,#ffffff03);text-align:center;max-width:800px;margin:30px auto}
+.final-card .script{font-size:clamp(2.8rem,8vw,5rem);color:var(--pink)}
+.final-card p{color:var(--muted);line-height:1.9}
+.music{position:fixed;right:18px;bottom:18px;z-index:10;display:none;align-items:center;gap:9px;background:#21101eeF;border:1px solid #e8c99a66;padding:9px 14px;border-radius:40px;box-shadow:0 8px 25px #0005}
+.music button{border:0;background:transparent;color:var(--cream);font-size:1rem}.music span{font-size:.75rem;color:var(--gold)}
+#toast{position:fixed;left:50%;bottom:85px;transform:translateX(-50%);z-index:20;background:#fff4ef;color:#5a2940;padding:12px 18px;border-radius:30px;display:none;box-shadow:0 8px 25px #0005;font-size:.85rem}
+
+.big-heart{display:block;margin:30px auto 18px;border:1px solid #f3b7ce88;border-radius:50%;width:112px;height:112px;font-size:3.7rem;color:#fff0f6;background:radial-gradient(circle at 35% 25%,#f5b5cf,#a83262 75%);box-shadow:0 0 0 12px #e98bb51a,0 0 55px #e477a966;animation:heartbeat 1.4s infinite;transition:transform .2s}
+.big-heart:active{transform:scale(.88)}
+@keyframes heartbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.09)}30%{transform:scale(1)}45%{transform:scale(1.06)}}
+.love-note{max-width:520px;min-height:64px;margin:15px auto 0;padding:18px 22px;border:1px solid #e8c99a66;border-radius:18px;background:#ffffff08;color:#f9dce8;line-height:1.8}
+.photo-card{cursor:zoom-in;transition:transform .25s,border-color .25s}
+.photo-card:hover{transform:translateY(-5px);border-color:#f4a9c7}
+.lightbox{display:none;position:fixed;inset:0;z-index:50;background:#09060ceF;align-items:center;justify-content:center;flex-direction:column;padding:30px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(92vw,900px);max-height:78vh;object-fit:contain;border-radius:12px;box-shadow:0 20px 80px #000}
+.lightbox p{color:#ffe5ef;font-family:"Cormorant Garamond",serif;font-size:1.4rem}
+.lightbox-close{position:absolute;top:18px;right:24px;background:#ffffff18;border:1px solid #ffffff55;color:white;border-radius:50%;width:44px;height:44px;font-size:1.8rem}
+.cake{touch-action:manipulation;user-select:none}
+
+@media(max-width:700px){.gallery{grid-template-columns:1fr}.photo-card{min-height:230px}.section{padding:75px 18px}.hero p{font-size:.93rem}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<section class="screen" id="welcome">
+  <div class="hero">
+    <div class="eyebrow">A little universe, made only for you</div>
+    <div class="script">To my favourite girl</div>
+    <h1>HAPPY BIRTHDAY,<br>MADHUMITHRA</h1>
+    <div class="rule"></div>
+    <p>Somewhere between all the ordinary days, you became my favourite part of life. So today, I made you a little place on the internet that belongs only to you. Take your time, my Mithumaa. This is from my heart. 💗</p>
+    <button class="btn" id="begin">Open your surprise <span>♡</span></button>
+    <div class="smallnote">A song, some memories, and a letter from JAYY.</div>
+  </div>
+</section>
+
+<div id="experience">
+  <section class="section center">
+    <div class="section-kicker reveal">December 1 · The day my favourite person was born</div>
+    <h2 class="section-title reveal">Today, the world celebrates you.</h2>
+    <p class="intro-copy reveal">And if I could, I would pause every clock, gather every beautiful thing, and make sure you knew just how special you are. Happy birthday, my love. ♡</p>
+  </section>
+  <div class="divider"></div>
+  <section class="section center">
+    <div class="section-kicker reveal">Little moments, forever memories</div>
+    <h2 class="section-title reveal">My favourite memories of us</h2>
+    <p class="intro-copy reveal">Add your favourite photos below. These little frames will turn into your own memory gallery.</p>
+    <div class="gallery">
+      <div class="photo-card has-image"><img src="photos/photo1.jpg" alt="A memory together"><span>One of my favourite smiles ♡</span></div>
+      <div class="photo-card has-image"><img src="photos/photo2.jpg" alt="A memory together"><span>Our little moments ♡</span></div>
+      <div class="photo-card has-image"><img src="photos/photo3.jpg" alt="A memory together"><span>A memory I keep close ♡</span></div>
+      <div class="photo-card has-image"><img src="photos/photo4.jpg" alt="A memory together"><span>My favourite person ♡</span></div>
+      <div class="photo-card has-image"><img src="photos/photo5.jpg" alt="A memory together"><span>Just us being us ♡</span></div>
+      <div class="photo-card has-image"><img src="photos/photo6.jpg" alt="A memory together"><span>This moment, always ♡</span></div>
+      <div class="photo-card has-image"><img src="photos/photo7.jpg" alt="A memory together"><span>More memories with you ♡</span></div>
+    </div>
+  </section>
+  <div class="divider"></div>
+  <section class="section">
+    <div class="center">
+      <div class="section-kicker reveal">A letter from my heart</div>
+      <h2 class="section-title reveal">For you, Mithumaa.</h2>
+      <p class="intro-copy reveal">Read every line slowly. I mean every word.</p>
+    </div>
+    <article class="letter-wrap">
+      <h3 class="letter-heading">HAPPY BIRTHDAY, MY MADHUMITHRA! 💗</h3>
+      <p class="reveal">Mithumaa, innaiku un birthday. Unakku theriyuma, indha December 1 enakku evlo special nu? Just calendar-la irukkura oru date illa idhu. Enakku romba romba special-aana oru naal. Yenna, indha naal la dhaan enakku ivlo pudicha oru person indha ulagathukku vandha. Unna naan meet pannuvom, ivlo attach aavom, orutharukku oruthar ivlo important aavom nu appove yaarukku theriyum? Aana innaiku yosichu paatha, nee porandha andha oru naal dhaan enakku ivlo beautiful-aana oru person-ah meet panra chance kuduthurukku. Adhukku naan evlo thankful-ah irukken nu enakke theriyala.</p>
+      <p class="reveal">Mithumaa, unakku theriyuma? Indha ulagathula evlo per irukkaanga, evlo beautiful-aana people irukkaanga. Aana enakku mattum yen un mela ivlo love, ivlo attachment nu sometimes enakke aachariyama irukkum. Oru person namma life-la vandhu namma favourite notification-ah, favourite voice-ah, favourite person-ah, namma daily thoughts ellathulayum irukkura alavukku maaruvaanga nu naan nenachukooda paakala. Aana nee enakku appadi aayitta. Un kooda pesuradhu, unna tease panradhu, un kitta affection kaamikiradhu, un voice kekkuradhu, idhellame enakku romba special. Nee just enakku pudicha ponnu mattum illa Mithu, enakku romba lucky-ah kidaicha person.</p>
+      <p class="reveal">Unakku naan onnu sollanum. Un life-la unakku enna aasai irundhaalum, enna achieve pannanum nu nenacha, adhellame nadakkanum. Un manasula irukkura aasai ellame nijamaaganum. Nee kanavu kaanura ovvoru vishayamum un life-la oru naal reality aaganum. Unakku eppovume happiness mattum dhaan irukkanum nu naan aasapaduren. Un face-la andha smile irukkura varaikkum enakku vera enna venum? Unakku oru naal kooda nee thaniya irukka maadhiri feel aaga koodadhu. Evlo problems vandhaalum, evlo tough days irundhaalum, nee adhellathayum overcome panni happy-ah irukkanum. Unakku indha ulagathula irukkura ella beautiful things-um kidaikkanum. Adhellam unakku kidaikka nee deserve panra.</p>
+      <p class="reveal">Mithumaa, naan unna epdi paakuren nu unakku theriyuma? Enakku nee romba special. En favourite woman, en favourite person, en favourite Valentine, en favourite blessing, ellame nee dhaan. Sometimes unna paatha, ivlo azhaga oru person en life-la epdi vandha nu thonum. Unna patthumaa, thangam nu koopidumbodhu enakku irukkura happiness vera level. Un kooda irukkura chinna chinna moments kooda enakku romba precious. Adhu periya memory-ah irukkanum nu avasiyam illa. Un kooda konjam neram pesuna kooda en day complete aana maadhiri feel aagum. Enakku unna evlo pudikkum nu words-la explain panna mudiyadhu.</p>
+      <p class="reveal">Innum onnu Mithu, naan unna birthday annikku mattum, special days annikku mattum love panna virumbala. Normal-aana days-la kooda unna adhe maadhiri love pannanum. Unakku tired-ah irukkura days-la, mood sari illaadha days-la, edhuvume correct-ah pogadha days-la kooda naan unna adhe affection-oda paathukanum. Namma sandhoshama irukkura moments mattum illa, normal-aana moments-layum unna love pannanum. Yenna enakku idhu oru special occasion love illa. Daily-um en manasula irukkura oru feeling. Naan evlo thadava I love you sonnaalum, adhu en manasula irukkura love-ku equal-ah irukkaadhu Mithumaa.</p>
+      <p class="reveal">And one day, namma rendu perum un birthday-ah onna celebrate pannanum. Namma ippo pesura dreams ellame nijamaagi, namakku pudicha places-ku poi, neraya photos eduthu, neraya memories create panni, un birthday-ku un pakkathula naan irukkanum. Appo un kooda irundhu birthday celebrate pannumbodhu, ippo irukkura indha feeling-ah vida innum happy-ah irukkanum. Innum pala birthdays, pala beautiful memories, pala sandaigal, pala sirippugal, pala cute moments — ellame namma rendu perukkum irukkanum. Years aanaalum, unna paakumbodhu indha same happiness enakku irukkanum. That's what I wish for.</p>
+      <p class="reveal">Happy Birthday, en chellam. Un existence-e enakku ivlo happiness kudukkudhuna, unakku naan evlo special-aana wishes sollanum nu yosichu paaru. Nee evlo loved nu unakku sila neram puriyaama irukkalaam. Aana naan unna evlo cherish panren, evlo miss panren, evlo important-ah nenakkuren nu unakku theriyanum. Nee en life-la irukkuradhu enakku romba periya blessing. Unna naan evlo value panren nu words-la solli mudikka mudiyadhu.</p>
+      <p class="reveal">And finally, Mithumaa, nee en innaiku mattum illa. Enakku pudicha naalaiyum nee dhaan. Future-la enna nadandhaalum, en life-oda ovvoru version-layum naan unna dhaan paakanum nu aasapaduren. Enakku nee mattum dhaan venum. My favourite girl, my one and only, my forever.</p>
+      <p class="sign reveal">With all the love I have in my heart,<br><br>Yours, JAYY. ❤️</p>
+      <p class="sign reveal">JAYY LOVES YOU MORE THAN ANYONE IN THIS ENTIRE UNIVERSE MITHUMAA 💗</p>
+    </article>
+  </section>
+  <div class="divider"></div>
+  <section class="section center">
+    <div class="section-kicker reveal">A tiny surprise, just for you</div>
+    <h2 class="section-title reveal">Tap my heart, Mithumaa.</h2>
+    <p class="intro-copy reveal">Every tap has a little reminder from me. Tap as many times as you want. ♡</p>
+    <button class="big-heart" id="heartTap" aria-label="Tap for a love note">♥</button>
+    <div class="love-note" id="loveNote" aria-live="polite">Unna evlo love panren nu daily sollanum pola irukku. ❤️</div>
+    <div class="divider" style="margin:55px auto 0;max-width:600px"></div>
+  </section>
+  <div class="divider"></div>
+  <section class="section center">
+    <div class="section-kicker reveal">One birthday wish</div>
+    <h2 class="section-title reveal">Make a wish, my love.</h2>
+    <p class="intro-copy reveal">Tap the cake to blow out your candle. May every little wish in your heart find its way to you.</p>
+    <div class="cake-area reveal">
+      <div class="cake" id="cake" role="button" tabindex="0" aria-label="Tap to blow out the candle">
+        <div class="cake-base"></div><div class="icing"></div><div class="cake-top"></div><div class="candle"></div><div class="flame"></div>
+      </div>
+      <button class="btn" id="wishBtn">Make a wish ✨</button>
+      <div class="wish" id="wish">I hope this year is gentle with you. I hope you laugh until your cheeks hurt, achieve everything you quietly dream about, feel loved on your hardest days, and never forget how precious you are to me. Happy birthday, Mithumaa. 💗</div>
+    </div>
+  </section>
+  <div class="divider"></div>
+  <section class="section">
+    <div class="final-card reveal">
+      <div class="section-kicker">A thousand times, and always</div>
+      <div class="script">I love you, Mithumaa.</div>
+      <h2 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem)">You are my today,<br>my favourite tomorrow.</h2>
+      <p>Happy Birthday, my Madhumithra. No website, no letter and no number of words could ever hold all the love I have for you. But I hope this little corner of the universe makes you smile today.</p>
+      <div class="rule"></div>
+      <div class="eyebrow">Forever yours · JAYY ❤️</div>
+      <p style="margin-top:22px">JAYY LOVES YOU MORE THAN ANYONE IN THIS ENTIRE UNIVERSE MITHUMAA 💗</p>
+      <button class="btn ghost" id="topBtn">Read it again ↑</button>
+    </div>
+  </section>
+</div>
+
+<div class="music" id="musicBar"><button id="musicToggle" aria-label="Play or pause music">▶</button><span id="musicLabel">Idhazhin Oram · paused</span></div>
+<audio id="song" src="song.mp3" loop preload="none"></audio>
+<div id="toast"></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo memory">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+  <img id="lightboxImage" alt="Our memory">
+  <p id="lightboxCaption"></p>
+</div>
+<script>
+const stars = document.getElementById('stars');
+for (let i=0;i<95;i++) {
+  const s=document.createElement('i'); s.className='star';
+  s.style.left=Math.random()*100+'%'; s.style.top=Math.random()*100+'%';
+  s.style.animationDelay=Math.random()*4+'s'; s.style.opacity=Math.random()*.7;
+  stars.appendChild(s);
+}
+const song=document.getElementById('song');
+const musicBar=document.getElementById('musicBar');
+const musicToggle=document.getElementById('musicToggle');
+const musicLabel=document.getElementById('musicLabel');
+function toast(message) {
+  const el=document.getElementById('toast'); el.textContent=message; el.style.display='block';
+  clearTimeout(window.toastTimer); window.toastTimer=setTimeout(()=>el.style.display='none',3200);
+}
+async function toggleMusic() {
+  if (song.paused) {
+    try {
+      await song.play(); musicToggle.textContent='Ⅱ'; musicLabel.textContent='Idhazhin Oram · playing';
+    } catch (e) {
+      toast('Add song.mp3 beside index.html, then tap play again.');
+    }
+  } else {
+    song.pause(); musicToggle.textContent='▶'; musicLabel.textContent='Idhazhin Oram · paused';
+  }
+}
+musicToggle.addEventListener('click',toggleMusic);
+
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}
+  });
+},{threshold:.12});
+function observeReveals(){document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));}
+observeReveals();
+
+function makePetals(count) {
+  for(let i=0;i<count;i++){
+    const p=document.createElement('div');p.className='petal';
+    p.textContent=['✦','♡','❀','♥'][Math.floor(Math.random()*4)];
+    p.style.left=Math.random()*100+'vw';
+    p.style.setProperty('--drift',(Math.random()*180-90)+'px');
+    p.style.animationDuration=(6+Math.random()*7)+'s';
+    p.style.fontSize=(12+Math.random()*17)+'px';
+    document.body.appendChild(p);setTimeout(()=>p.remove(),14000);
+  }
+}
+document.getElementById('begin').addEventListener('click',()=>{
+  document.getElementById('welcome').style.display='none';
+  document.getElementById('experience').style.display='block';
+  musicBar.style.display='flex';
+  window.scrollTo({top:0,behavior:'smooth'});
+  observeReveals(); makePetals(24);
+});
+setInterval(()=>{
+  if(document.getElementById('experience').style.display==='block')makePetals(2);
+},2200);
+
+// Tap a photo to open it full-screen.
+const lightbox=document.getElementById('lightbox');
+document.querySelectorAll('.photo-card img').forEach(img=>{
+  img.addEventListener('click',()=>{
+    document.getElementById('lightboxImage').src=img.src;
+    document.getElementById('lightboxCaption').textContent=img.parentElement.querySelector('span')?.textContent||'A memory with you ♡';
+    lightbox.classList.add('open');
+  });
+});
+function closeLightbox(){lightbox.classList.remove('open');}
+document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox();});
+
+// A new little love note appears on every heart tap.
+const loveNotes=[
+  'Mithumaa, un sirippu paatha enakku automatic-ah happy aagidum. ❤️',
+  'Un kooda pesura andha chinna chinna moments dhaan enakku romba special.',
+  'Nee tired-ah irundhaalum, unakku naan eppovume support-ah irukkanum.',
+  'Unna patthumaa, thangam nu koopidumbodhu enakku evlo sandhosham theriyuma? 🥹',
+  'Enakku daily kidaikkura favourite notification nee dhaan.',
+  'Un dreams ellame nijamaaganum. Naan eppovume un pakkathula iruppen.',
+  'Unna tease panradhu, sirikka vaikkaradhu — idhellam enakku romba pudikkum.',
+  'Innum neraya birthdays namma onna celebrate pannanum, Mithumaa. 💗',
+  'Nee en life-la irukkuradhe enakku oru periya happiness.',
+  'I love you nu sollradhu easy; aana unna evlo love panren nu explain panna mudiyadhu.'
+];
+let noteIndex=0;
+document.getElementById('heartTap').addEventListener('click',()=>{
+  document.getElementById('loveNote').textContent=loveNotes[noteIndex%loveNotes.length];
+  noteIndex++; makePetals(8);
+});
+
+// Cake: support tap, click, keyboard, and the separate wish button.
+let cakeDone=false;
+function blowOutCandle(){
+  if(cakeDone)return;
+  cakeDone=true;
+  const cake=document.getElementById('cake');
+  cake.classList.add('blown');
+  document.getElementById('wish').style.display='block';
+  document.getElementById('wishBtn').textContent='Your wish is sent 💗';
+  document.getElementById('wishBtn').disabled=true;
+  toast('Wish sent to the universe, Mithumaa! ✨');
+  makePetals(35);
+}
+const cake=document.getElementById('cake');
+cake.addEventListener('click',blowOutCandle);
+cake.addEventListener('touchend',e=>{e.preventDefault();blowOutCandle();},{passive:false});
+cake.addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();blowOutCandle();}
+});
+document.getElementById('wishBtn').addEventListener('click',blowOutCandle);
+document.getElementById('topBtn').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body></html>

@@ -1,0 +1,1 @@
+Place up to three photos here. See README.txt for how to connect them in index.html.
